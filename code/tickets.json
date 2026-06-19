@@ -1,0 +1,22 @@
+{
+  "tickets": [
+    {
+      "id": "TICKET-123",
+      "description": "The system is experiencing intermittent outages due to high CPU usage.",
+      "resolution": "Increased CPU capacity and applied load balancing.",
+      "status": "Resolved"
+    },
+    {
+      "id": "TICKET-456",
+      "description": "Database connection errors are occurring during peak traffic.",
+      "resolution": "Optimized database queries and increased connection pool size.",
+      "status": "Resolved"
+    },
+    {
+      "id": "TICKET-789",
+      "description": "Users are reporting slow response times when accessing the dashboard.",
+      "resolution": "Optimized API response times and implemented caching.",
+      "status": "Resolved"
+    }
+  ]
+}
